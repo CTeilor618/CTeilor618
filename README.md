@@ -1,4 +1,3 @@
-## Hi there 👋
 # ¡Hola! Soy Cesar 🚀
 
 No me limito a escribir código que funcione; me aseguro de entender la lógica detrás de cada proceso para construir soluciones que realmente resuelvan problemas de raíz. Como Técnico en Sistemas, combino la estructura del desarrollo de software con la precisión técnica del hardware y la gestión de datos.
