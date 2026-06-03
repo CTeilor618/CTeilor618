@@ -1,16 +1,18 @@
 ## Hi there 👋
+# ¡Hola! Soy Cesar 🚀
 
-<!--
-**CTeilor618/CTeilor618** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+No me limito a escribir código que funcione; me aseguro de entender la lógica detrás de cada proceso para construir soluciones que realmente resuelvan problemas de raíz. Como Técnico en Sistemas, combino la estructura del desarrollo de software con la precisión técnica del hardware y la gestión de datos.
 
-Here are some ideas to get you started:
+Mi enfoque está en la eficiencia: automatizar lo tedioso, estructurar bases de datos limpias y garantizar que la infraestructura tecnológica soporte el crecimiento de un proyecto sin fallar. Me apasiona profundizar en la documentación técnica, diagnosticar problemas complejos y ejecutar con disciplina. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Si buscas a alguien que no necesite supervisión constante y que se tome la responsabilidad de tu sistema en serio, hablemos.
+
+---
+
+### 🛠️ Tecnologías y Herramientas
+* **Programación y Automatización:** Visual Basic, Excel Avanzado (Macros).
+* **Infraestructura y Soporte:** Mantenimiento preventivo y correctivo de hardware, optimización de sistemas operativos.
+* **Enfoque Actual:** Profundizando en seguridad informática, automatización de scripts, lectura de documentación técnica y desarrollo de software.
+
+---
+✉️ **Contacto:** apazavargascesar3@gmail.com
